@@ -1,0 +1,104 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Tahoma, Arial;
+    background: #111;
+    color: #fff;
+}
+
+/* Header */
+header {
+    background: #000;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header a {
+    color: #fff;
+    text-decoration: none;
+}
+
+nav a {
+    margin: 0 10px;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(#000, #222);
+}
+
+/* Filter */
+.filter {
+    text-align: center;
+    margin: 20px;
+}
+
+button {
+    background: #c9a227;
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+/* Products */
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background: #1c1c1c;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card p {
+    color: #c9a227;
+    font-weight: bold;
+}
+
+/* Cart */
+.cart {
+    padding: 30px;
+    text-align: center;
+}
+
+/* WhatsApp */
+.whatsapp {
+    display: inline-block;
+    background: #25D366;
+    color: #fff;
+    padding: 15px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    margin-top: 20px;
+}
+
+/* Footer */
+footer {
+    background: #000;
+    text-align: center;
+    padding: 10px;
+}
